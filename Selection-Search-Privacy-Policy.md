@@ -1,5 +1,3 @@
-# Selection Search Privacy Policy
-
 This privacy policy describes what kind of data the extension has access to
 when an user is using the extension, and what data that is stored by the 
 extension.
